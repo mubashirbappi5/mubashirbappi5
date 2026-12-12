@@ -150,7 +150,7 @@ Epoch 7/7  ███████████░░░░░░░░░░░   
  
 <a href="https://www.linkedin.com/in/mubashir-bappi-developer/"><img src="https://img.shields.io/badge/LinkedIn-Mubassir_Bappi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/mubashirbappi5"><img src="https://img.shields.io/badge/GitHub-mubashirbappi5-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://mubashirbappi.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Website-00D4FF?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.mubashirbappi.live/"><img src="https://img.shields.io/badge/Portfolio-Website-00D4FF?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
 <a href="https://web.facebook.com/mubashirbappi/"><img src="https://img.shields.io/badge/Facebook-Connect-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
  
 <br/><br/>
