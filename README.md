@@ -100,18 +100,7 @@ Alongside AI/ML, I have professional experience developing modern web applicatio
 
 ---
 
-## 📚 Currently Exploring
 
-- Deep Learning & Neural Networks
-- PyTorch & TensorFlow
-- Advanced Natural Language Processing
-- Model Optimization
-- FastAPI for ML Model Deployment
-- AI Application Development
-- Large Language Models (LLMs)
-- Generative AI
-
----
 
 ## 📈 GitHub Statistics
 
