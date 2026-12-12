@@ -112,5 +112,5 @@
 <circle class="node" cx="1140" cy="115" r="5" opacity=".8"><animate attributeName="r" values="4;7;4" dur="2.5s" begin="0.1s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;1;.5" dur="2.5s" begin="0.1s" repeatCount="indefinite"/></circle>
 <circle class="node" cx="1140" cy="155" r="5" opacity=".8"><animate attributeName="r" values="4;7;4" dur="2.5s" begin="1.7s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;1;.5" dur="2.5s" begin="1.7s" repeatCount="indefinite"/></circle>
 <text x="600" y="112" text-anchor="middle" class="sans" font-size="66" font-weight="800" fill="url(#name)" letter-spacing="1">Mubassir Bappi</text>
-<text x="600" y="158" text-anchor="middle" class="sans" font-size="20" fill="#c9d1d9" letter-spacing="2">AI &amp; ML ENGINEER IN TRAINING  •  FULL-STACK DEVELOPER</text>
+<text x="600" y="158" text-anchor="middle" class="sans" font-size="20" fill="#c9d1d9" letter-spacing="2">AI &amp; ML ENGINEER  •  FULL-STACK DEVELOPER</text>
 </svg>
