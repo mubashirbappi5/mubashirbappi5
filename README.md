@@ -1,7 +1,7 @@
 <!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
 <div align="center">
  
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:00d4ff&height=220&section=header&text=Mubassir%20Bappi&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20ML%20Engineer%20in%20Training%20%E2%80%A2%20Full-Stack%20Developer&descAlignY=60&descSize=18&animation=fadeIn" alt="Mubassir Bappi" />
+<img width="100%" src="./assets/header.svg" alt="Mubassir Bappi - AI & ML Engineer in Training" />
  
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=650&lines=%3E+Initializing+neural+network...+%F0%9F%A7%A0;%3E+Loading+model%3A+mubassir_bappi.pkl;%3E+Full-Stack+Dev+%E2%86%92+AI%2FML+Engineer;%3E+Training+on+data.+Learning+every+day." alt="Typing SVG" />
  
