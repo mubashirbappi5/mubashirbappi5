@@ -16,9 +16,7 @@
  
 <br/>
  
-<div align="center">
-<img width="100%" src="https://github.com/mubashirbappi5/mubashirbappi5/blob/main/ChatGPT%20Image%20Sep%2015%2C%202026%2C%2012_28_04%20PM.png?raw=true" alt="Mubassir Bappi - AI and Machine Learning Engineer" />
-</div>
+
  
 <!-- ═══════════════════════════  ABOUT  ═══════════════════════════ -->
  
