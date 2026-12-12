@@ -136,7 +136,7 @@ Epoch 7/7  ███████████░░░░░░░░░░░   
  
 <img width="80%" src="https://streak-stats.demolab.com?user=mubashirbappi5&theme=tokyonight&hide_border=true&background=0f0c29&ring=00d4ff&fire=7c3aed&currStreakLabel=00d4ff" alt="GitHub streak" />
  
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mubashirbappi5&bg_color=0f0c29&color=00d4ff&line=7c3aed&point=ffffff&area=true&area_color=302b63&hide_border=true&title_color=00d4ff" alt="Contribution graph" />
+<img width="100%" src="https://raw.githubusercontent.com/mubashirbappi5/mubashirbappi5/output/ai-snake.svg" />
  
 </div>
  
