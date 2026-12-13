@@ -119,7 +119,7 @@ Epoch 7/7  ███████████░░░░░░░░░░░   
 | **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js, Express" /> |
 | **Database** | <img src="https://skillicons.dev/icons?i=mongodb,postgres,firebase&theme=dark" alt="MongoDB, PostgreSQL, Firebase" /> |
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,docker,vercel&theme=dark" alt="Git, GitHub, VS Code, Postman, Figma, Docker, Vercel" /> |
-| **CMS** | <img src="https://img.shields.io/badge/Wix-0C0C0C?style=for-the-badge&logo=wix&logoColor=white" alt="Wix" /> <img src="https://img.shields.io/badge/Wix_Studio-0C0C0C?style=for-the-badge&logo=wix&logoColor=white" alt="Wix Studio" /> <img src="https://img.shields.io/badge/Velo-0C0C0C?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="Velo Development" /> |
+| **CMS** | <img src="https://img.shields.io/badge/Wix-0C0C0C?style=for-the-badge&logo=wix&logoColor=white" alt="Wix" /> <img src="https://img.shields.io/badge/Wix_Studio-0C0C0C?style=for-the-badge&logo=wix&logoColor=white" alt="Wix Studio" /> <img src="https://img.shields.io/badge/Velo-0C0C0C?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="Velo Development" /> <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" /> |
  
 </div>
  
