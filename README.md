@@ -139,6 +139,40 @@ Epoch 7/7  ██████████████████████  1
 | **CMS** | <img src="https://img.shields.io/badge/Wix-0C0C0C?style=for-the-badge&logo=wix&logoColor=white" alt="Wix" /> <img src="https://img.shields.io/badge/Wix_Studio-0C0C0C?style=for-the-badge&logo=wix&logoColor=white" alt="Wix Studio" /> <img src="https://img.shields.io/badge/Velo-0C0C0C?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="Velo Development" /> <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" /> |
  
 </div>
+
+
+<!-- ═══════════════════════════  AWARDS  ═══════════════════════════ -->
+
+## 🏆 Awards & Certifications
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="200">
+      <a href="https://www.wix.com/studio/community/studio-league/certified/sm-technology">
+        <img src="./assets/wix-studio-developer-badge.png" width="160" alt="Wix Studio Certified Developer Expert badge" />
+      </a>
+    </td>
+    <td align="center" width="200">
+      <a href="https://www.wix.com/studio/community/studio-league/certified/sm-technology">
+        <img src="./assets/wix-studio-certified-card.png" width="180" alt="Wix Studio Certified Developer Expert card" />
+      </a>
+    </td>
+    <td width="320">
+      <h3>🎖️ Wix Studio Certified Developer</h3>
+      <p>
+        <b>Level:</b> Expert<br/>
+        <b>Track:</b> Developer · Websites<br/>
+        <b>League:</b> Wix Studio League · 2026
+      </p>
+      <a href="https://www.wix.com/studio/community/studio-league/certified/sm-technology"><img src="https://img.shields.io/badge/View_Certification-0C0C0C?style=for-the-badge&logo=wix&logoColor=white" alt="View certification" /></a>
+    </td>
+  </tr>
+</table>
+
+</div>
+
  
 <!-- ═══════════════════════════  STATS  ═══════════════════════════ -->
  
