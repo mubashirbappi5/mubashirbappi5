@@ -29,7 +29,7 @@ class MubassirBappi(FullStackDeveloper, AIEngineer):
         self.role        = "Full-Stack Developer → AI & ML Engineer"
         self.focus       = ["Machine Learning", "NLP", "Deep Learning"]
         self.web_stack   = ["React", "Next.js", "Node.js", "MongoDB"]
-        self.currently   = "Exploring Neural Networks 🧠"
+        self.currently   = "Building real-world Deep Learning projects 🧠"
         self.motto       = "Learning every day. Building every day. Growing every day."
  
     def goal(self):
@@ -51,9 +51,10 @@ Epoch 3/7  ██████████████████████  1
 Epoch 4/7  ██████████████████████  100%  ✅  ML algorithms & classification models
 Epoch 5/7  ██████████████████████  100%  ✅  NLP: preprocessing · Bag of Words · TF-IDF
 Epoch 6/7  ██████████████████████  100%  ✅  NLP text classification models
-Epoch 7/7  ███████████░░░░░░░░░░░   50%  ⏳  Deep Learning & Neural Networks
+Epoch 7/7  ██████████████████████  100%  ✅  Deep Learning & Neural Networks
  
->> loss: decreasing 📉   accuracy: increasing 📈   status: still training...
+>> loss: minimized 📉   accuracy: maximized 📈   status: training complete ✅
+>> next: building & deploying intelligent systems 🚀
 ```
  
 <!-- ═══════════════════════════  AI / ML STACK  ═══════════════════════════ -->
@@ -101,7 +102,8 @@ Epoch 7/7  ███████████░░░░░░░░░░░   
 <img src="https://img.shields.io/badge/Unsupervised_Learning-7C3AED?style=for-the-badge&logo=databricks&logoColor=white" alt="Unsupervised Learning" />
 <img src="https://img.shields.io/badge/NLP-00D4FF?style=for-the-badge&logo=openai&logoColor=black" alt="NLP" />
 <img src="https://img.shields.io/badge/TF--IDF_%7C_BoW-0f0c29?style=for-the-badge" alt="TF-IDF and Bag of Words" />
-<img src="https://img.shields.io/badge/Deep_Learning-In_Progress-ff6b6b?style=for-the-badge" alt="Deep Learning - in progress" />
+<img src="https://img.shields.io/badge/Deep_Learning-Completed-22C55E?style=for-the-badge" alt="Deep Learning - completed" />
+<img src="https://img.shields.io/badge/Neural_Networks-302b63?style=for-the-badge" alt="Neural Networks" />
  
 </div>
  
@@ -134,7 +136,7 @@ Epoch 7/7  ███████████░░░░░░░░░░░   
  
 <img width="80%" src="https://streak-stats.demolab.com?user=mubashirbappi5&theme=tokyonight&hide_border=true&background=0f0c29&ring=00d4ff&fire=7c3aed&currStreakLabel=00d4ff" alt="GitHub streak" />
  
-<img width="100%" src="https://raw.githubusercontent.com/mubashirbappi5/mubashirbappi5/output/ai-snake.svg" />
+<img width="100%" src="https://raw.githubusercontent.com/mubashirbappi5/mubashirbappi5/output/ai-snake.svg" alt="Contribution snake eating my GitHub contributions" />
  
 </div>
  
