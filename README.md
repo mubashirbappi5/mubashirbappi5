@@ -8,7 +8,7 @@
 <br/>
  
 <a href="https://www.linkedin.com/in/mubashir-bappi-a36905434/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://mubashirbappi.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Visit-00D4FF?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.mubashirbappi.live/"><img src="https://img.shields.io/badge/Portfolio-Visit-00D4FF?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
 <a href="https://github.com/mubashirbappi5"><img src="https://img.shields.io/github/followers/mubashirbappi5?style=for-the-badge&logo=github&label=Followers&color=302b63" alt="GitHub followers" /></a>
 <img src="https://komarev.com/ghpvc/?username=mubashirbappi5&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views" />
  
