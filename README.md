@@ -28,6 +28,7 @@ class MubassirBappi(FullStackDeveloper, AIEngineer):
     def __init__(self):
         self.role        = "Full-Stack Developer → AI & ML Engineer"
         self.focus       = ["Machine Learning", "NLP", "Deep Learning"]
+        self.dl_stack    = ["TensorFlow", "Keras", "PyTorch"]
         self.web_stack   = ["React", "Next.js", "Node.js", "MongoDB"]
         self.currently   = "Building real-world Deep Learning projects 🧠"
         self.motto       = "Learning every day. Building every day. Growing every day."
@@ -51,7 +52,7 @@ Epoch 3/7  ██████████████████████  1
 Epoch 4/7  ██████████████████████  100%  ✅  ML algorithms & classification models
 Epoch 5/7  ██████████████████████  100%  ✅  NLP: preprocessing · Bag of Words · TF-IDF
 Epoch 6/7  ██████████████████████  100%  ✅  NLP text classification models
-Epoch 7/7  ██████████████████████  100%  ✅  Deep Learning & Neural Networks
+Epoch 7/7  ██████████████████████  100%  ✅  Deep Learning & Neural Networks (TensorFlow · Keras · PyTorch)
  
 >> loss: minimized 📉   accuracy: maximized 📈   status: training complete ✅
 >> next: building & deploying intelligent systems 🚀
@@ -92,6 +93,20 @@ Epoch 7/7  ██████████████████████  1
     <td align="center" width="96">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="48" height="48" alt="Jupyter" />
       <br/><sub><b>Jupyter</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="48" height="48" alt="TensorFlow" />
+      <br/><sub><b>TensorFlow</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" width="48" height="48" alt="Keras" />
+      <br/><sub><b>Keras</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="48" height="48" alt="PyTorch" />
+      <br/><sub><b>PyTorch</b></sub>
     </td>
   </tr>
 </table>
