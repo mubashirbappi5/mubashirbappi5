@@ -54,7 +54,7 @@ Epoch 5/9  ██████████████████████  1
 Epoch 6/9  ██████████████████████  100%  ✅  NLP text classification models
 Epoch 7/9  ██████████████████████  100%  ✅  Deep Learning & Neural Networks (TensorFlow · Keras · PyTorch)
 Epoch 8/9  ██████████████████████  100%  ✅  Transformers & Attention mechanism
-Epoch 9/9  ██████████████████████  100%  ✅  Generative AI & LLM apps with LangChain
+Epoch 9/9  ██████████████████████  100%  ✅  Generative AI · LangChain · RAG · Vector Databases
 
 >> loss: minimized 📉   accuracy: maximized 📈   status: training complete ✅
 >> next: building & deploying real-world GenAI systems 🚀
@@ -128,6 +128,8 @@ Epoch 9/9  ██████████████████████  1
 <img src="https://img.shields.io/badge/Transformers-FF6F00?style=for-the-badge" alt="Transformers" />
 <img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=for-the-badge" alt="Generative AI" />
 <img src="https://img.shields.io/badge/LLMs-00D4FF?style=for-the-badge" alt="LLMs" />
+<img src="https://img.shields.io/badge/RAG-Retrieval_Augmented_Generation-0EA5E9?style=for-the-badge" alt="RAG - Retrieval Augmented Generation" />
+<img src="https://img.shields.io/badge/Vector_Databases-FF4F8B?style=for-the-badge" alt="Vector Databases" />
 
  
 </div>
