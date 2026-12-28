@@ -42,20 +42,22 @@ me = MubassirBappi()
 <!-- ═══════════════════════════  TRAINING LOG  ═══════════════════════════ -->
  
 ## 📉 Training Log — *My Learning Journey*
- 
+
 ```bash
 $ python train.py --model=mubassir --target="AI/ML Engineer"
- 
-Epoch 1/7  ██████████████████████  100%  ✅  Python fundamentals & scientific computing
-Epoch 2/7  ██████████████████████  100%  ✅  NumPy · Pandas · Matplotlib · Seaborn
-Epoch 3/7  ██████████████████████  100%  ✅  Machine Learning fundamentals
-Epoch 4/7  ██████████████████████  100%  ✅  ML algorithms & classification models
-Epoch 5/7  ██████████████████████  100%  ✅  NLP: preprocessing · Bag of Words · TF-IDF
-Epoch 6/7  ██████████████████████  100%  ✅  NLP text classification models
-Epoch 7/7  ██████████████████████  100%  ✅  Deep Learning & Neural Networks (TensorFlow · Keras · PyTorch)
- 
+
+Epoch 1/9  ██████████████████████  100%  ✅  Python fundamentals & scientific computing
+Epoch 2/9  ██████████████████████  100%  ✅  NumPy · Pandas · Matplotlib · Seaborn
+Epoch 3/9  ██████████████████████  100%  ✅  Machine Learning fundamentals
+Epoch 4/9  ██████████████████████  100%  ✅  ML algorithms & classification models
+Epoch 5/9  ██████████████████████  100%  ✅  NLP: preprocessing · Bag of Words · TF-IDF
+Epoch 6/9  ██████████████████████  100%  ✅  NLP text classification models
+Epoch 7/9  ██████████████████████  100%  ✅  Deep Learning & Neural Networks (TensorFlow · Keras · PyTorch)
+Epoch 8/9  ██████████████████████  100%  ✅  Transformers & Attention mechanism
+Epoch 9/9  ██████████████████████  100%  ✅  Generative AI & LLM apps with LangChain
+
 >> loss: minimized 📉   accuracy: maximized 📈   status: training complete ✅
->> next: building & deploying intelligent systems 🚀
+>> next: building & deploying real-world GenAI systems 🚀
 ```
  
 <!-- ═══════════════════════════  AI / ML STACK  ═══════════════════════════ -->
@@ -108,6 +110,10 @@ Epoch 7/7  ██████████████████████  1
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="48" height="48" alt="PyTorch" />
       <br/><sub><b>PyTorch</b></sub>
     </td>
+    <td align="center" width="96">
+      <img src="https://cdn.simpleicons.org/langchain/1C3C3C/FFFFFF" width="48" height="48" alt="LangChain" />
+      <br/><sub><b>LangChain</b></sub>
+    </td>
   </tr>
 </table>
  
@@ -115,10 +121,14 @@ Epoch 7/7  ██████████████████████  1
  
 <img src="https://img.shields.io/badge/Supervised_Learning-2563EB?style=for-the-badge&logo=databricks&logoColor=white" alt="Supervised Learning" />
 <img src="https://img.shields.io/badge/Unsupervised_Learning-7C3AED?style=for-the-badge&logo=databricks&logoColor=white" alt="Unsupervised Learning" />
-<img src="https://img.shields.io/badge/NLP-00D4FF?style=for-the-badge&logo=openai&logoColor=black" alt="NLP" />
+<img src="https://img.shields.io/badge/NLP-00D4FF?style=for-the-badge" alt="NLP" />
 <img src="https://img.shields.io/badge/TF--IDF_%7C_BoW-0f0c29?style=for-the-badge" alt="TF-IDF and Bag of Words" />
 <img src="https://img.shields.io/badge/Deep_Learning-Completed-22C55E?style=for-the-badge" alt="Deep Learning - completed" />
 <img src="https://img.shields.io/badge/Neural_Networks-302b63?style=for-the-badge" alt="Neural Networks" />
+<img src="https://img.shields.io/badge/Transformers-FF6F00?style=for-the-badge" alt="Transformers" />
+<img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=for-the-badge" alt="Generative AI" />
+<img src="https://img.shields.io/badge/LLMs-00D4FF?style=for-the-badge" alt="LLMs" />
+
  
 </div>
  
