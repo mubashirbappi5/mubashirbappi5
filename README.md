@@ -114,6 +114,10 @@ Epoch 9/9  ██████████████████████  1
       <img src="https://cdn.simpleicons.org/langchain/1C3C3C/FFFFFF" width="48" height="48" alt="LangChain" />
       <br/><sub><b>LangChain</b></sub>
     </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="48" height="48" alt="FastAPI" />
+      <br/><sub><b>FastAPI</b></sub>
+    </td>
   </tr>
 </table>
  
