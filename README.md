@@ -154,7 +154,7 @@ Epoch 9/9  ██████████████████████  1
 |:---:|:---|
 | **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind, Redux" /> |
 | **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js, Express" /> |
-| **Database** | <img src="https://skillicons.dev/icons?i=mongodb,postgres,firebase&theme=dark" alt="MongoDB, PostgreSQL, Firebase" /> |
+| **Database** | <img src="https://skillicons.dev/icons?i=mongodb,postgres,firebase,supabase&theme=dark" alt="MongoDB, PostgreSQL, Firebase, Supabase" /> <img src="https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black" alt="Neon DB" height="48" /> |
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,docker,vercel&theme=dark" alt="Git, GitHub, VS Code, Postman, Figma, Docker, Vercel" /> |
 | **CMS** | <img src="https://img.shields.io/badge/Wix-0C0C0C?style=for-the-badge&logo=wix&logoColor=white" alt="Wix" /> <img src="https://img.shields.io/badge/Wix_Studio-0C0C0C?style=for-the-badge&logo=wix&logoColor=white" alt="Wix Studio" /> <img src="https://img.shields.io/badge/Velo-0C0C0C?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="Velo Development" /> <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" /> |
  
